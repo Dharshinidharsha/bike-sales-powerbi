@@ -10,8 +10,3 @@ Power BI, DAX, Power Query
 - Cleaned and transformed the data in Power Query
 - Built table relationships and DAX measures
 - Created a 6-page interactive dashboard
-
-## Key Insights
-- Top dealers: [add yours]
-- Best-performing region: [add yours]
-- Key trend: [add yours]
